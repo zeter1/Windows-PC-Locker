@@ -8,3 +8,5 @@
 - [CHANGELOG.md](../CHANGELOG.md) — принятые изменения.
 
 Правила упаковки находятся в `build_exe.bat` и `tools/build_windows.ps1`. Self-test не подтверждает работу в интерактивном пользовательском сеансе.
+
+Workflow [Windows checks](../.github/workflows/windows-checks.yml) запускает безопасный `--self-test` с покрытием `computer_locker.pyw`. В успешном запуске файл `coverage.xml` доступен в артефакте `zeter-coverage`. Это покрытие самопроверки без блокировки сеанса и изменения режима питания.
