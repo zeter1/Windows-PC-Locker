@@ -2,6 +2,10 @@
 
 # Windows PC Locker
 
+![Windows PC Locker — ZeTer](docs/branding/zeter-portfolio.svg)
+
+**ZeTer** · [Portfolio](https://github.com/zeter1/zeter1) · [Website](https://dkoles.com/) · [Releases (check status)](https://github.com/zeter1/Windows-PC-Locker/releases) · [Changelog](CHANGELOG.md)
+
 **Windows PC Locker** is a lightweight Windows system utility that locks the current session using the standard `LockWorkStation` mechanism and can keep the computer awake while long-running background tasks continue.
 
 The application does not implement its own password screen, store PIN codes, or replace Windows security. Authentication after locking is handled by the standard Windows lock screen.

@@ -2,6 +2,10 @@
 
 # Windows PC Locker
 
+![Windows PC Locker — ZeTer](docs/branding/zeter-portfolio.svg)
+
+**ZeTer** · [Портфолио](https://github.com/zeter1/zeter1) · [Сайт](https://dkoles.com/) · [Релизы (проверить статус)](https://github.com/zeter1/Windows-PC-Locker/releases) · [История изменений](CHANGELOG.md)
+
 **Windows PC Locker** — лёгкая системная утилита для Windows, которая блокирует текущий сеанс стандартным механизмом `LockWorkStation` и при необходимости не даёт компьютеру уйти в сон, пока длительные фоновые задачи продолжают работу.
 
 Программа не создаёт собственный экран пароля, не хранит PIN-коды и не заменяет безопасность Windows. За вход после блокировки отвечает стандартный экран Windows.
