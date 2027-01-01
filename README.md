@@ -185,7 +185,7 @@ GitHub Actions выполняет те же безопасные проверк�
 
 ## Контакты для связи:
 
-- [zeter11@gmail.com](mailto:zeter11@gmail.com)
+- `zeter11@gmail.com`
 - [https://t.me/zeter1](https://t.me/zeter1)
 - [https://www.linkedin.com/in/zeter/](https://www.linkedin.com/in/zeter/)
 - [https://www.facebook.com/zeter1](https://www.facebook.com/zeter1)
